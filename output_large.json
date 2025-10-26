@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "graph_id": 1,
+      "vertices": 20,
+      "edges": 20,
+      "kruskal": {
+        "total_cost": 160,
+        "operations": 79,
+        "time_ms": 1.340625
+      },
+      "prim": {
+        "total_cost": 20,
+        "operations": 1,
+        "time_ms": 0.322
+      }
+    },
+    {
+      "graph_id": 2,
+      "vertices": 25,
+      "edges": 75,
+      "kruskal": {
+        "total_cost": 116,
+        "operations": 378,
+        "time_ms": 0.140083
+      },
+      "prim": {
+        "total_cost": 116,
+        "operations": 55,
+        "time_ms": 0.159958
+      }
+    },
+    {
+      "graph_id": 3,
+      "vertices": 30,
+      "edges": 217,
+      "kruskal": {
+        "total_cost": 57,
+        "operations": 1215,
+        "time_ms": 0.194125
+      },
+      "prim": {
+        "total_cost": 57,
+        "operations": 56,
+        "time_ms": 0.248292
+      }
+    }
+  ]
+}

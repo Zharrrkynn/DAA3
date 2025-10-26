@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "graph_id": 1,
+      "vertices": 4,
+      "edges": 4,
+      "kruskal": {
+        "total_cost": 25,
+        "operations": 9,
+        "time_ms": 2.002708
+      },
+      "prim": {
+        "total_cost": 25,
+        "operations": 4,
+        "time_ms": 0.321958
+      }
+    },
+    {
+      "graph_id": 2,
+      "vertices": 6,
+      "edges": 15,
+      "kruskal": {
+        "total_cost": 10,
+        "operations": 45,
+        "time_ms": 0.028667
+      },
+      "prim": {
+        "total_cost": 10,
+        "operations": 5,
+        "time_ms": 0.039166
+      }
+    }
+  ]
+}
